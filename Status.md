@@ -1,4 +1,3 @@
-# Status
 Retrieve basic information from a Minecraft server such as MOTD, player count, max players, and the favicon. This is the same method that Minecraft uses internally to get information about servers in the Multiplayer menu of the game. This is a reliable method of getting server info and will work with all servers as long as the correct method is used.
 
 ## Ping Methods
