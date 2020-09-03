@@ -1,6 +1,0 @@
-- [Home](https://github.com/PassTheMayo/Minecraft-Ping/wiki)
-- API
-  - [Status](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Status)
-  - [Query](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Query)
-  - [RCON](https://github.com/PassTheMayo/Minecraft-Ping/wiki/RCON)
-- [Models](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models)
