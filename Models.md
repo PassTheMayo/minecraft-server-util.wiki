@@ -1,24 +1,28 @@
 # Models
 All of the models are documented here, including options and response models.
 
-## `PingOptions`
+## `BaseOptions`
 
 ```ts
-interface PingOptions {
+interface BaseOptions {
     port?: number,
-    protocolVersion?: number,
-    pingTimeout?: number,
-    enableSRV?: boolean
+    enableSRV?: boolean,
+    timeout?: number
+}
+```
+
+## `StatusOptions`
+
+```ts
+interface StatusOptions extends BaseOptions {
+    protocolVersion?: number
 }
 ```
 
 ## `QueryOptions`
 
 ```ts
-interface QueryOptions {
-    port?: number,
-    queryTimeout?: number,
-    enableSRV?: boolean,
+interface QueryOptions extends BaseOptions {
     sessionID?: number
 }
 ```
@@ -26,11 +30,8 @@ interface QueryOptions {
 ## `RCONOptions`
 
 ```ts
-interface RCONOptions {
-    port?: number,
-    password?: string,
-    connectTimeout?: number,
-    enableSRV?: boolean
+interface RCONOptions extends BaseOptions {
+    password?: string
 }
 ```
 
