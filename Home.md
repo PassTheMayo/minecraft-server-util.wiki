@@ -3,10 +3,10 @@ This is the wiki for the `minecraft-server-util` package. It will teach you ever
 ## Table of Contents
 
 - API
-  - [Status](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Status)
-  - [Query](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Query)
-  - [RCON](https://github.com/PassTheMayo/Minecraft-Ping/wiki/RCON)
-- [Models](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models)
+  - [Status](https://github.com/PassTheMayo/minecraft-server-util/wiki/Status)
+  - [Query](https://github.com/PassTheMayo/minecraft-server-util/wiki/Query)
+  - [RCON](https://github.com/PassTheMayo/minecraft-server-util/wiki/RCON)
+- [Models](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models)
 
 ## Support
 
