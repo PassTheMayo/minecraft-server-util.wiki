@@ -10,4 +10,4 @@ This is the wiki for the `minecraft-server-util` package. It will teach you ever
 
 ## Support
 
-If you need any support with this library, it is recommended that you ask someone who is experienced with JavaScript. [The Coding Den](https://discord.gg/code) (not affiliated) is a great server for receiving support with any programming language. Just make sure to ask in the appropriate `#nodejs` channel.
+If you need any support with this library, feel free to join our official Discord server: [https://discord.gg/e7jgDYY](https://discord.gg/e7jgDYY). Even if you don't need any help, come hang out with us!
