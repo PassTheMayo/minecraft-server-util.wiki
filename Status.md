@@ -23,10 +23,6 @@ util.status('play.hypixel.net')
     });
 ```
 
-## Response
-
-The following table is a list of properties that exist on the response object. This is 
-
 ## API
 
 ### `util.status(host: string, options?: StatusOptions): Promise<StatusResponse>`
