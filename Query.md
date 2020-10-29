@@ -18,8 +18,28 @@ util.query('play.hypixel.net', { port: 25565 }) // port is optional
 
 ### `util.query(host: string, options?: QueryOptions): Promise<BasicQueryResponse>`
 
-Performs a basic query on a Minecraft Java edition server. The server must have `enable-query` turned on for this to work. The first argument is the host as a string which is required. The second argument is the options object as [QueryOptions](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models#fullqueryresponse) which is optional. The return type is a promise which resolves to a [BasicQueryResponse](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models#basicqueryresponse).
+Performs a basic query on a Minecraft Java edition server. The server must have `enable-query` turned on for this to work.
+
+Return Type: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[BasicQueryResponse](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models#basicqueryresponse)>
+
+#### Arguments
+
+Name    | Type                                                                                          | Notes
+------- | --------------------------------------------------------------------------------------------- | -----
+host    | string                                                                                        | The host of the server to query
+options | [QueryOptions](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models#queryoptions) | The options to use when querying
+
+---
 
 ### `util.queryFull(host: string, options?: QueryOptions): Promise<FullQueryResponse>`
 
-Performs a full query on a Minecraft Java edition server. The server must have `enable-query` turned on for this to work. The first argument is the host as a string which is required. The second argument is the options object as [QueryOptions](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models#fullqueryresponse) which is optional. The return type is a promise which resolves to a [FullQueryResponse](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models#fullqueryresponse).
+Performs a full query on a Minecraft Java edition server. The server must have `enable-query` turned on for this to work.
+
+Return Type: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[FullQueryResponse](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models#fullqueryresponse)>
+
+#### Arguments
+
+Name    | Type                                                                                          | Notes
+------- | --------------------------------------------------------------------------------------------- | -----
+host    | string                                                                                        | The host of the server to query
+options | [QueryOptions](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models#queryoptions) | The options to use when querying

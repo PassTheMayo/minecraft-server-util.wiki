@@ -6,6 +6,7 @@ This is the wiki for the `minecraft-server-util` package. It will teach you ever
   - [Status](https://github.com/PassTheMayo/minecraft-server-util/wiki/Status)
   - [Query](https://github.com/PassTheMayo/minecraft-server-util/wiki/Query)
   - [RCON](https://github.com/PassTheMayo/minecraft-server-util/wiki/RCON)
+  - [Description](https://github.com/PassTheMayo/minecraft-server-util/wiki/Description)
 - [Models](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models)
 
 ## Support

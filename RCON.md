@@ -26,19 +26,53 @@ client.connect()
 
 ### `new util.RCON(host: string, options?: RCONOptions): RCON`
 
-Creates a new RCON instance used for connecting and running commands on the server. Please refer to the example. The first argument is the host as a string that is required. The second argument is the options as an [RCONOptions](https://github.com/PassTheMayo/Minecraft-Ping/wiki/Models#rconoptions) object which is optional. The return type should be an instance of the `RCON` class used for connecting and running commands.
+Creates a new RCON instance used for connecting and running commands on the server. Please refer to the example.
+
+Return Type: Instance of [RCON](https://github.com/PassTheMayo/minecraft-server-util/wiki/RCON)
+
+#### Arguments
+
+Name    | Type                                                                                        | Notes
+------- | ------------------------------------------------------------------------------------------- | -----
+host    | string                                                                                      | The host of the server
+options | [RCONOptions](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models#rconoptions) | The options to use when connecting to the server
 
 ### `RCON#connect(): Promise<void>`
 
 Connects to the server and sends the specified authentication data. This must be called and be successful before any commands can be executed on the server's behalf.
 
+Return Type: void
+
+#### Arguments
+
+Name | Type | Notes
+---- | ---- | -----
+\-   | -    | -
+
 ### `RCON#on(event: string, listener: (...args) => void): void`
 
-This is used for retrieving events from the RCON client. A list of acceptable event names is listed below. The first argument is the event name as a string that is required. The second argument is the callback function which is required. The return type is void.
+This is used for retrieving events from the RCON client. A list of acceptable event names is listed below.
+
+Return Type: void
+
+#### Arguments
+
+Name     | Type     | Notes
+-------- | -------- | -----
+event    | string   | The event name to bind to
+listener | function | The callback to call when the event is emitted
 
 ### `RCON#run(command: string): Promise<void>`
 
 This is the method used for executing commands on the server after the RCON client has successfully authenticated using `RCON#connect()`. After a command is run, the output will be emitted as an event of the name `output`. The list of all the event names is below. The first argument is the command as a string that is required. The return type is a promise which resolves to void.
+
+Return Type: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<void>
+
+#### Arguments
+
+Name    | Type   | Notes
+------- | ------ | -----
+command | string | The command to execute on the server
 
 ## Events
 
