@@ -1,7 +1,7 @@
 Retrieve basic information from a Minecraft server such as MOTD, player count, max players, and the favicon. This is the same method that Minecraft uses internally to get information about servers in the Multiplayer menu of the game. This is a reliable method of getting server info and will work with all servers as long as the correct method is used.
 
 ## Status Methods
-There are several protocol changes over the years of Minecraft that require different implementations to get the status of the server. All of the methods below are exported from the package as a property.
+There are several protocol changes over the years of Minecraft that require different implementations to get the status of a Java Edition server. If you are looking to get the status of a Bedrock Edition server, use the `statusBedrock()` method instead. All of the methods below are exported from the package as a property.
 
 Minecraft Version | `status()` | `statusFE01FA()` | `statusFE01()` | `statusFE()`
 ----------------- | -------- | -------------- | ------------ | ----------
@@ -10,11 +10,24 @@ Minecraft Version | `status()` | `statusFE01FA()` | `statusFE01()` | `statusFE()
 1.4.2 - 1.5.2     | No       | No             | **Yes**      | **Yes**
 Beta 1.8 - 1.3.2  | No       | No             | No           | **Yes**
 
-## Example
+## Java Edition Example
 ```js
 const util = require('minecraft-server-util');
 
 util.status('play.hypixel.net')
+    .then((result) => {
+        console.log(result);
+    })
+    .catch((error) => {
+        console.error(error);
+    });
+```
+
+## Bedrock Edition Example
+```js
+const util = require('minecraft-server-util');
+
+util.statusBedrock('mco.mineplex.com')
     .then((result) => {
         console.log(result);
     })
@@ -36,6 +49,18 @@ Name    | Type                                                                  
 ------- | ----------------------------------------------------------------------------------------------- | -----
 host    | string                                                                                          | The host of the server
 options | [StatusOptions](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models#statusoptions) | The options to use when retrieving the status
+
+### `util.statusBedrock(host: string, options?: BedrockStatusOptions): Promise<BedrockStatusResponse>`
+This method is used to retrieve the status of any Bedrock Edition Minecraft server. This is an experimental API and may have some bugs.
+
+Return Type: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)<[BedrockStatusResponse](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models#bedrockstatusresponse)>
+
+#### Arguments
+
+Name    | Type                                                                                            | Notes
+------- | ----------------------------------------------------------------------------------------------- | -----
+host    | string                                                                                          | The host of the server
+options | [BedrockStatusOptions](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models#bedrockstatusoptions) | The options to use when retrieving the status
 
 ### `util.statusFE01FA(host: string, options?: StatusOptions): Promise<StatusResponse>`
 This is an older version of the status protocol that was used for retrieving the status of a Minecraft Java edition server between the versions 1.6.1 and 1.6.4. All newer servers should still work with using this format, but if possible please use the most recent status format available for the server version you intend to retrieve the status of.

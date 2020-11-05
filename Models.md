@@ -19,6 +19,14 @@ interface StatusOptions extends BaseOptions {
 }
 ```
 
+## `BedrockStatusOptions`
+
+```ts
+interface BedrockStatusOptions extends BaseOptions {
+    clientGUID?: number
+}
+```
+
 ## `QueryOptions`
 
 ```ts
@@ -39,42 +47,46 @@ interface RCONOptions extends BaseOptions {
 
 ```ts
 interface StatusResponse {
-	host: string;
-	port: number;
+	host: string,
+	port: number,
 	srvRecord: {
 		host: string,
 		port: number
 	} | null,
-	version: string | null;
-	protocolVersion: number | null;
-	onlinePlayers: number | null;
-	maxPlayers: number | null;
-	samplePlayers: SamplePlayer[] | null;
-	description: Description | null;
-	favicon: string | null;
-	modInfo: ModInfo | null;
+	version: string | null,
+	protocolVersion: number | null,
+	onlinePlayers: number | null,
+	maxPlayers: number | null,
+	samplePlayers: SamplePlayer[] | null,
+	description: Description | null,
+	favicon: string | null,
+	modInfo: ModInfo | null
 }
 ```
 
-## `RawStatusResponse`
+## `BedrockStatusResponse`
 
 ```ts
-interface RawStatusResponse {
-	version?: {
-		name?: string,
-		protocol?: number
-	},
-	players?: {
-		max?: number,
-		online?: number,
-		sample?: {
-			name: string,
-			id: string
-		}[]
-	},
-	description?: Chat | string,
-	favicon?: string,
-	modinfo?: ModInfo
+interface BedrockStatusResponse {
+	host: string,
+	port: number,
+	srvRecord: {
+		host: string,
+		port: number
+	} | null,
+	edition: string | null,
+	serverGUID: bigint,
+	motdLine1: Description | null,
+	motdLine2: Description | null,
+	version: string | null,
+	protocolVersion: number | null,
+	maxPlayers: number | null,
+	onlinePlayers: number | null,
+	serverID: string | null,
+	gameMode: string | null,
+	gameModeID: number | null,
+	portIPv4: number | null,
+	portIPv6: number | null
 }
 ```
 
@@ -131,53 +143,4 @@ interface ModInfo {
 		version: string
 	}[]
 }
-```
-
-## `Chat`
-
-```ts
-interface Chat {
-	text?: string,
-	bold?: 'true' | 'false',
-	italic?: 'true' | 'false',
-	underlined?: 'true' | 'false',
-	strikethrough?: 'true' | 'false',
-	obfuscated?: 'true' | 'false',
-	color?: ColorCode | FormatCode,
-	extra?: Chat[]
-}
-```
-
-## `ColorCode: String`
-
-```ts
-type ColorCode =
-	| 'black'
-	| 'dark_blue'
-	| 'dark_green'
-	| 'dark_aqua'
-	| 'dark_red'
-	| 'dark_purple'
-	| 'gold'
-	| 'gray'
-	| 'dark_gray'
-	| 'blue'
-	| 'green'
-	| 'aqua'
-	| 'red'
-	| 'light_purple'
-	| 'yellow'
-	| 'white';
-```
-
-## `FormatCode: String`
-
-```ts
-type FormatCode =
-	| 'obfuscated'
-	| 'bold'
-	| 'strikethrough'
-	| 'underline'
-	| 'italic'
-	| 'reset';
 ```

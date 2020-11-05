@@ -39,3 +39,15 @@ Return Type: string
 Name | Type | Notes
 ---- | ---- | -----
 \-   | -    | -
+
+### `Description#toANSI(): string`
+
+Replaces all of the formatting characters with ANSI escape codes. This is helpful for printing formatted descriptions within an ANSI compliant terminal.
+
+Return Type: string
+
+#### Arguments
+
+Name | Type | Notes
+---- | ---- | -----
+\-   | -    | -
