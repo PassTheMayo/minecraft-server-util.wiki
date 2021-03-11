@@ -6,7 +6,6 @@ All of the models are documented here, including options and response models.
 ```ts
 interface BaseOptions {
     port?: number,
-    enableSRV?: boolean,
     timeout?: number
 }
 ```
@@ -15,6 +14,7 @@ interface BaseOptions {
 
 ```ts
 interface StatusOptions extends BaseOptions {
+    enableSRV?: boolean,
     protocolVersion?: number
 }
 ```
@@ -31,6 +31,7 @@ interface BedrockStatusOptions extends BaseOptions {
 
 ```ts
 interface QueryOptions extends BaseOptions {
+    enableSRV?: boolean,
     sessionID?: number
 }
 ```
@@ -39,7 +40,16 @@ interface QueryOptions extends BaseOptions {
 
 ```ts
 interface RCONOptions extends BaseOptions {
+    enableSRV?: boolean,
     password?: string
+}
+```
+
+## `ScanLANOptions`
+
+```ts
+interface ScanLANOptions {
+    scanTime?: number
 }
 ```
 
@@ -121,6 +131,24 @@ interface FullQueryResponse {
     maxPlayers: number | null,
     players: string[],
     description: Description
+}
+```
+
+## `ScanLANResponse`
+
+```ts
+interface ScanLANResponse {
+    servers: ScanLANServer[];
+}
+```
+
+## `ScanLANServer`
+
+```ts
+interface ScanLANServer {
+    host: string;
+    port: number;
+    description: Description;
 }
 ```
 
