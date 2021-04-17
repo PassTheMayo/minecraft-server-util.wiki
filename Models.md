@@ -70,7 +70,9 @@ interface StatusResponse {
 	samplePlayers: SamplePlayer[] | null,
 	description: Description | null,
 	favicon: string | null,
-	modInfo: ModInfo | null
+	modInfo: ModInfo | null,
+	rawResponse: RawStatusResponse | null,
+	roundTripLatency: number
 }
 ```
 
@@ -80,10 +82,6 @@ interface StatusResponse {
 interface BedrockStatusResponse {
 	host: string,
 	port: number,
-	srvRecord: {
-		host: string,
-		port: number
-	} | null,
 	edition: string | null,
 	serverGUID: bigint,
 	motdLine1: Description | null,
@@ -96,7 +94,8 @@ interface BedrockStatusResponse {
 	gameMode: string | null,
 	gameModeID: number | null,
 	portIPv4: number | null,
-	portIPv6: number | null
+	portIPv6: number | null,
+	roundTripLatency: number
 }
 ```
 
@@ -111,7 +110,8 @@ interface BasicQueryResponse {
     levelName: string,
     onlinePlayers: number,
     maxPlayers: number,
-    description: Description
+    description: Description,
+    roundTripLatency: number
 }
 ```
 
@@ -130,7 +130,8 @@ interface FullQueryResponse {
     onlinePlayers: number | null,
     maxPlayers: number | null,
     players: string[],
-    description: Description
+    description: Description,
+    roundTripLatency: number
 }
 ```
 
