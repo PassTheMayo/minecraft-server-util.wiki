@@ -51,3 +51,15 @@ Return Type: string
 Name | Type | Notes
 ---- | ---- | -----
 \-   | -    | -
+
+### `Description#toHTML(): string`
+
+Returns the description as an HTML string with the proper styling to embed within a website. Obfuscated (magic) formatting is the only edge case. Obfuscated formatting is a `<span>` element with the class `minecraft-formatting-obfuscated`. To make this work, implement your own JavaScript method that updates the content of this tag or its children's content with random ASCII characters.
+
+Return Type: string
+
+#### Arguments
+
+Name | Type | Notes
+---- | ---- | -----
+\-   | -    | -
