@@ -7,7 +7,7 @@ This is the wiki for the `minecraft-server-util` package. It will teach you ever
   - [Query](https://github.com/PassTheMayo/minecraft-server-util/wiki/Query)
   - [RCON](https://github.com/PassTheMayo/minecraft-server-util/wiki/RCON)
   - [Scan LAN](https://github.com/PassTheMayo/minecraft-server-util/wiki/ScanLAN)
-  - [Description](https://github.com/PassTheMayo/minecraft-server-util/wiki/Description)
+  - [Favicon](https://github.com/PassTheMayo/minecraft-server-util/wiki/Favicon)
 - [Models](https://github.com/PassTheMayo/minecraft-server-util/wiki/Models)
 
 ## Support

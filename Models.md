@@ -68,10 +68,10 @@ interface StatusResponse {
 	onlinePlayers: number | null,
 	maxPlayers: number | null,
 	samplePlayers: SamplePlayer[] | null,
-	description: Description | null,
-	favicon: string | null,
+	motd: MOTD | null,
+	favicon: Favicon | null,
 	modInfo: ModInfo | null,
-	rawResponse: RawStatusResponse | null,
+	rawResponse?: RawStatusResponse | null,
 	roundTripLatency: number
 }
 ```
@@ -84,8 +84,7 @@ interface BedrockStatusResponse {
 	port: number,
 	edition: string | null,
 	serverGUID: bigint,
-	motdLine1: Description | null,
-	motdLine2: Description | null,
+	motd: MOTD | null,
 	version: string | null,
 	protocolVersion: number | null,
 	maxPlayers: number | null,
@@ -147,9 +146,19 @@ interface ScanLANResponse {
 
 ```ts
 interface ScanLANServer {
-    host: string;
-    port: number;
-    description: Description;
+    host: string,
+    port: number,
+    motd: MOTD
+}
+```
+
+## `MOTD`
+
+```ts
+interface MOTD {
+    raw: string,
+    clean: string,
+    html: string
 }
 ```
 
