@@ -53,6 +53,21 @@ interface ScanLANOptions {
 }
 ```
 
+## `SendVoteOptions`
+
+```ts
+interface SendVoteOptions {
+    host: string,
+    port?: number,
+    serviceName: string,
+    username: string,
+    timestamp?: number,
+    uuid?: string,
+    timeout?: number,
+    token: string
+}
+```
+
 ## `StatusResponse`
 
 ```ts
